@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tomato Guardian Film Demo</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main class="film-app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Tomato Guardian home">Tomato Guardian</a>
+        <nav class="film-tabs" aria-label="Film versions">
+          <button class="tab active" type="button" data-film="product">Product Mode</button>
+          <button class="tab" type="button" data-film="story">Story Mode</button>
+          <button class="tab" type="button" data-film="hand">Hand Mode</button>
+        </nav>
+        <button class="sound-toggle" type="button" aria-label="Toggle sound">Sound On</button>
+      </header>
+
+      <section class="cinema" aria-label="Tomato Guardian cinematic demo">
+        <div class="scene-bg">
+          <div class="city-lights"></div>
+          <div class="grid-dome"></div>
+          <div class="danger-scan"></div>
+          <div class="safe-scan"></div>
+          <div class="threat-path"><span></span><span></span><span></span></div>
+        </div>
+
+        <div class="scene-world">
+          <div class="student actor">
+            <span class="head"></span>
+            <span class="hair"></span>
+            <span class="body"></span>
+            <span class="backpack"></span>
+            <span class="strap"></span>
+            <span class="bag-tomato"></span>
+          </div>
+
+          <div class="suspect actor">
+            <span class="hood"></span>
+            <span class="body"></span>
+          </div>
+
+          <div class="police-car actor">
+            <span class="lightbar"></span>
+            <span class="body"></span>
+            <span class="wheel front"></span>
+            <span class="wheel rear"></span>
+          </div>
+
+          <div class="hands">
+            <span class="hand left"></span>
+            <span class="hand right"></span>
+          </div>
+
+          <div class="phone-ui">
+            <span class="notch"></span>
+            <b>Emergency Call Sent</b>
+            <i></i>
+            <small>GPS location shared</small>
+          </div>
+
+          <div class="location-map">
+            <span class="route"></span>
+            <span class="pin"></span>
+            <b>LIVE</b>
+          </div>
+        </div>
+
+        <section class="product-board" aria-label="Tomato Guardian product mode overview">
+          <div class="product-mode-card" data-mode-card="normal">
+            <div class="mode-copy">
+              <p>Normal Mode</p>
+              <h2>Quiet standby</h2>
+              <span>Infrared sensing keeps watching nearby movement without drawing attention.</span>
+            </div>
+            <img src="assets/tomato/mode-normal.png" alt="Tomato Guardian normal mode">
+            <ul>
+              <li>Infrared sensing</li>
+              <li>Silent guarding</li>
+              <li>Low power standby</li>
+              <li>Hidden charm design</li>
+            </ul>
+          </div>
+
+          <div class="product-mode-card" data-mode-card="angry">
+            <div class="mode-copy">
+              <p>Angry Mode</p>
+              <h2>Active warning</h2>
+              <span>Danger detection triggers recording, red light, alarm, and location sharing.</span>
+            </div>
+            <img src="assets/tomato/mode-angry.png" alt="Tomato Guardian angry mode">
+            <ul>
+              <li>Continuous recording</li>
+              <li>High-decibel alarm</li>
+              <li>Red flash warning</li>
+              <li>Immediate GPS share</li>
+            </ul>
+          </div>
+
+          <div class="product-mode-card" data-mode-card="safe">
+            <div class="mode-copy">
+              <p>Safe Recovery</p>
+              <h2>Alarm stops</h2>
+              <span>After safety is confirmed, the warning stops while evidence capture continues.</span>
+            </div>
+            <img src="assets/tomato/mode-safe.png" alt="Tomato Guardian safe recovery mode">
+            <ul>
+              <li>Recording continues</li>
+              <li>Location stays shared</li>
+              <li>Alarm stops</li>
+              <li>Quiet guarding</li>
+            </ul>
+          </div>
+
+          <div class="product-mode-card" data-mode-card="danger">
+            <div class="mode-copy">
+              <p>Danger Unresolved</p>
+              <h2>Escalation stays on</h2>
+              <span>If risk remains, the purple-red alert keeps warning and contacts help again.</span>
+            </div>
+            <img src="assets/tomato/mode-danger.png" alt="Tomato Guardian danger unresolved mode">
+            <ul>
+              <li>Recording + location</li>
+              <li>Alarm reactivation</li>
+              <li>Purple warning glow</li>
+              <li>Emergency contacts</li>
+            </ul>
+          </div>
+
+          <aside class="product-feature-stack">
+            <article>
+              <img src="assets/tomato/mode-normal.png" alt="">
+              <div><b>Metal ring design</b><span>Attach to a bag, keychain, or daily carry item.</span></div>
+            </article>
+            <article>
+              <img src="assets/tomato/camera-360.jpg" alt="">
+              <div><b>360 camera</b><span>Stem-centered camera records the surrounding scene.</span></div>
+            </article>
+            <article>
+              <img src="assets/tomato/mode-danger.png" alt="">
+              <div><b>All-side coverage</b><span>No blind-spot evidence capture during escalation.</span></div>
+            </article>
+          </aside>
+        </section>
+
+        <figure class="device mode-normal" aria-label="Tomato Guardian device">
+          <div class="tomato-image"></div>
+          <div class="pressure-dent left"></div>
+          <div class="pressure-dent right"></div>
+          <div class="green-sense"></div>
+          <div class="blue-guardian"></div>
+          <div class="purple-alert"></div>
+          <div class="red-glow"></div>
+          <div class="bolts"><span></span><span></span><span></span><span></span></div>
+          <div class="rec-frame"><b>REC</b></div>
+          <div class="countdown">5</div>
+          <div class="scan-360"><span></span><span></span><span></span><span></span><span></span></div>
+        </figure>
+
+        <aside class="camera-card">
+          <img src="assets/tomato/camera-360.jpg" alt="360 camera reference">
+        </aside>
+
+        <div class="hud">
+          <p class="kicker" id="sceneKicker">Product Showcase</p>
+          <h1 id="sceneTitle">Tomato Guardian</h1>
+          <p id="sceneText">Making Every Solo Journey Safer</p>
+        </div>
+
+        <div class="film-control">
+          <button class="play-button" type="button">Start Film</button>
+          <div class="progress-track"><span></span></div>
+          <p><span id="sceneIndex">01</span> / <span id="sceneTotal">24</span></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
